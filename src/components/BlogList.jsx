@@ -7,6 +7,15 @@ import { getDocs, collection } from 'firebase/firestore';
 const BlogList = () => {
   const logs = [
     {
+      date: "23-12-2026",
+      title: "the_HC_files.md",
+      excerpt: "Hacking IITK's health portal.",
+      category: "CYBERSEC",
+      readTime: "8 min",
+      link: "/blog/hc_iitk",
+      slug: "hc_iitk"
+    },
+    {
       date: "06-08-2026",
       title: "counting_bytes.md",
       excerpt: "Turning a 3 KB difference into a data leak.",
@@ -14,15 +23,6 @@ const BlogList = () => {
       readTime: "5 min",
       link: "/blog/counting_bytes",
       slug: "counting_bytes"
-    },
-    {
-      date: "30-06-2026",
-      title: "the_ghost_print_2.md",
-      excerpt: "From a hacky fix to a mainline Linux driver.",
-      category: "KERNEL",
-      readTime: "4 min",
-      link: "/blog/ghost_print_part2",
-      slug: "ghost_print_part2"
     },
     {
       date: "22-12-2025",
